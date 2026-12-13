@@ -1,0 +1,20 @@
+sort1 uses: bubble sort
+
+How do you know?: with random5000 = 0.033s user time
+with random50000 = 5.055s user time
+with sorted50000 = 0.024s, When the numbers are sorted it does not take a lot of time (lower bounding = n)
+with sorted5000 = 0.005s
+
+sort2 uses: merge sort
+
+How do you know?: with random5000 = 0.005s
+with random50000 = 0.023s user time, This is the lowest time when there's a lot of numbers to sort
+with sorted50000 = 0.029
+with sorted5000 = 0.002s
+
+sort3 uses: selection sort
+
+How do you know?: with random5000 = 0.022s
+with random50000 = 1.735s user time
+with sorted50000 = 1.747s, When the numbers are sorted it takes to much time, O(n2), has a much higher upper bounding
+with sorted5000 = 0.020s
