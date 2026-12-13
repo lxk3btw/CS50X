@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+  <title>Trivia!</title>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      let option1 = document.querySelector("#option1");
+      let option2 = document.querySelector("#option2");
+      let option3 = document.querySelector("#option3");
+      let answer1 = document.querySelector("#answer1");
+      let answer2 = document.querySelector("#answer2");
+      let popup = document.querySelector("#popup");
+      let confirm = document.querySelector("#confirm");
+      option1.addEventListener("click", function () {
+        option1.style.backgroundColor = "red";
+        answer1.textContent = "Incorrect";
+      });
+      option2.addEventListener("click", function () {
+        option2.style.backgroundColor = "green";
+        answer1.textContent = "Correct!";
+      });
+      option3.addEventListener("click", function () {
+        option3.style.backgroundColor = "red";
+        answer1.textContent = "Incorrect";
+      });
+      confirm.addEventListener("click", function () {
+        let answer = answer2.value.trim().toLowerCase();
+        if (answer === "68") {
+          popup.textContent = "Correct!";
+          answer2.style.backgroundColor = "green";
+        } else {
+          popup.textContent = "Incorrect";
+          answer2.style.backgroundColor = "red";
+        }
+      }
+      );
+    }
+    );
+  </script>
+</head>
+
+<body>
+  <div class="header">
+    <h1>Trivia!</h1>
+  </div>
+
+  <div class="container">
+    <div class="section">
+      <h2>Part 1: Multiple Choice </h2>
+      <hr>
+      <h3>What's 63 + 5?</h3>
+      <button id="option1">67</button>
+      <button id="option2">68</button>
+      <button id="option3">69</button>
+      <p id="answer1"></p>
+    </div>
+
+    <div class="section">
+      <h2>Part 2: Free Response</h2>
+      <hr>
+      <h3>Type your answer to the previous question:</h3>
+      <input type="text" autocomplete="off" id="answer2">
+      <button id="confirm">Confirm</button>
+      <p id="popup"></p>
+    </div>
+  </div>
+</body>
+
+</html>
