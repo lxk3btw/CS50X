@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <link href="styles.css" rel="stylesheet">
+  <title>Books</title>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">About me</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+        aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+          <a class="nav-link" href="football.html">Football</a>
+          <a class="nav-link" href="goals.html">Goals</a>
+          <a class="nav-link active" aria-current="page" href="books.html">Books</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="header">
+    <h1>Books &amp; Reading</h1>
+  </header>
+
+  <main class="container">
+    <section class="section p-4 rounded mb-4">
+      <div class="row align-items-center g-4">
+        <div class="col-md-4 text-center">
+          <img src="harukiMurakami.jpg" class="img-fluid rounded page-img" alt="Books collection">
+        </div>
+        <div class="col-md-8">
+          <h2>Why I Love Reading</h2>
+          <p>
+            Reading is one of my main hobbies. Whenever I want to disconnect from screens and coding,
+            getting lost in a good book is my favorite way to unwind.
+          </p>
+          <p>
+            Below are a few of my all-time favorite books and authors—click on each one to read more.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section p-4 rounded">
+      <h2 class="mb-3">Favorites List</h2>
+      <div class="accordion" id="booksAccordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#bookOne"
+              aria-expanded="true" aria-controls="bookOne">
+              The Invisible Life of Addie LaRue — V. E. Schwab
+            </button>
+          </h3>
+          <div id="bookOne" class="accordion-collapse collapse show" data-bs-parent="#booksAccordion">
+            <div class="accordion-body">
+              One of my favorite novels. A captivating story about
+              memory, art, and what it means to leave a mark on the world across centuries.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bookTwo"
+              aria-expanded="false" aria-controls="bookTwo">
+              The Boy Who Drew Constellations — Alice Kellen
+            </button>
+          </h3>
+          <div id="bookTwo" class="accordion-collapse collapse" data-bs-parent="#booksAccordion">
+            <div class="accordion-body">
+              An emotional and memorable story about love,
+              dreams, and growing together through every stage of life.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bookThree"
+              aria-expanded="false" aria-controls="bookThree">
+              Haruki Murakami (Favorite Author)
+            </button>
+          </h3>
+          <div id="bookThree" class="accordion-collapse collapse" data-bs-parent="#booksAccordion">
+            <div class="accordion-body">
+              I really enjoy reading <strong>Haruki Murakami</strong> in general. His surreal atmosphere, introspective
+              characters, and unique storytelling style always pull me in.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>CS50x Homepage</p>
+  </footer>
+</body>
+
+</html>

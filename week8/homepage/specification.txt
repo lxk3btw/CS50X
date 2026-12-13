@@ -1,0 +1,24 @@
+HTML Tags:
+1. <nav>
+2. <header>
+3. <main>
+4. <section>
+5. <footer>
+6. <h1>
+7. <h2>
+8. <p>
+9. <ul>
+10. <img>
+
+CSS Properties:
+1. background-color
+2. color
+3. font-family
+4. padding
+5. object-fit
+
+Bootstrap:
+I used Bootstrap 5.3 for the responsive navigation bar, grid layout (containers, rows, and columns), cards, an image carousel on the football page, and an accordion on the books page.
+
+JavaScript:
+I used JavaScript in script.js to add an interactive button on the home page that cycles through and displays fun facts about me when clicked.
