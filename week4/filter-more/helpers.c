@@ -39,6 +39,40 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
 // Blur image
 void blur(int height, int width, RGBTRIPLE image[height][width])
 {
+    RGBTRIPLE temp = image // to store the original values
+    for (int i = 0; i < height; i++)
+    {
+        for (int j = 0; j < width; j++)
+        {
+            int sumRed = 0, sumGreen = 0, sumBlue = 0;
+            int count = 0;
+
+            // Iterate over neighboring pixels
+            for (int di = -1; di <= 1; di++)
+            {
+                for (int dj = -1; dj <= 1; dj++)
+                {
+                    int ni = i + di;
+                    int nj = j + dj;
+
+                    // Check if neighbor exists
+                    if (ni >= 0 && ni < height && nj >= 0 && nj < width)
+                    {
+                        sumRed += temp[ni][nj].rgbtRed;
+                        sumGreen += temp[ni][nj].rgbtGreen;
+                        sumBlue += temp[ni][nj].rgbtBlue;
+                        count++;
+                    }
+                }
+            }
+
+            // Calculate average and assign to pixel
+            image[i][j].rgbtRed = round(sumRed / (float)count);
+            image[i][j].rgbtGreen = round(sumGreen / (float)count);
+            image[i][j].rgbtBlue = round(sumBlue / (float)count);
+        }
+    }
+
     return;
 }
 
